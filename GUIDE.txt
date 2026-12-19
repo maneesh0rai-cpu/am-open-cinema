@@ -1,0 +1,58 @@
+A&M OPEN CINEMA   /   v0.2   /   SUPERVISED EDIT DESK
+
+SETUP ON MAC
+1. Extract this folder and keep the files together. You need Python 3.9+
+   and a recent FFmpeg (6+ recommended) with ffprobe and libx264.
+   With Homebrew installed, run in Terminal
+       brew install python ffmpeg
+2. Double-click Start Studio.command. Alternatively open Terminal in
+   the extracted folder and run
+       python3 studio.py
+3. Your browser opens a private local address. If needed, paste the URL
+   printed in Terminal into Chrome. Keep Terminal open. Ctrl+C stops it.
+   Launch one instance and edit in one tab only. No account or API key.
+
+ONE-MINUTE TOUR
+The demo uses silent geometric test cards. Three 30-second clips make up
+the timeline. Choose Compare to see both boundaries. Preview plays the
+alternate take with two seconds of context. Approve applies it at 40–48s.
+The 10-second alternate starts at second 1. Undo restores the original.
+Export cut writes an MP4 and a Final Cut XML edit with five segments.
+Browser playback switches files at cuts and can pause. Judge timing on
+the rendered MP4. The clock shows minutes, seconds and frames at 25 fps.
+
+REAL EPISODES
+• Click + Episode. Import the script as plain UTF-8 text or DOCX, or paste.
+  Check DOCX extraction. It reads main document text, not embedded media,
+  comments or headers. Load your own production guide for the planning brief.
+  The software stores and appends the text. It cannot interpret the trainer.
+• Choose A for supplied speech or narration, B for scripted dialogue.
+  Assign each reference its role. Reference audio is for planning only.
+• Add source videos in story order in Media & export. Use H.264 MP4 with
+  AAC audio and 25 fps when possible. Reorder before creating repairs.
+• Set the in point and first excluded frame. Describe the actual problem,
+  state in and required state out. Copy the template from Generation brief.
+  Review it with your AI assistant, select only relevant instructions,
+  and attach source references yourself before generating in Higgsfield.
+  External generation is optional. See README.md.
+• Import the new take with the correct lead-in. Compare, preview and check
+  gaze, props, contact, dialogue, pacing, lighting and the final group shot.
+  Only approved takes enter the edit. Overlapping approvals are blocked.
+  Replacement audio follows the take. A silent take gives silence.
+  Restore original audio or add a separate dialogue track in Final Cut.
+• Export and import the .fcpxml via File > Import > XML in Final Cut Pro.
+  Check relinking, timing and audio before delivery. This is a rough cut,
+  not an original-camera conform. The export uses normalized H.264 copies,
+  25 fps, stereo 48 kHz, letterboxing as needed and the selected resolution.
+  Use SDR media. No automatic HDR grading, transitions, music or final mix.
+
+STORAGE
+Files stay in ~/Movies/Open Cinema. Keep the folder in place for XML links.
+Back up the entire folder. Files removed from a timeline remain on disk.
+Export creates a fresh pair each time. Leave room for normalized copies.
+Do not expose the local server to the network. Use trusted files only.
+
+VERIFICATION
+Tested with Python, FFmpeg and headless Chromium on Linux. The demo export
+was checked for 2,250 frames, stereo track duration and both cut positions.
+The Mac launcher and actual Final Cut import still need a Mac test.
