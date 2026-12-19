@@ -1,0 +1,35 @@
+{
+  "source_sha256": "ac30e2a456c9e72520e33e00c3ae2dc37ba181f395a5d8b9763fc357d64c2314",
+  "frames": 1500,
+  "fps": 25,
+  "stereo_seconds": "60.000000",
+  "edits": [
+    [
+      "0/25s",
+      "0/25s",
+      "175/25s"
+    ],
+    [
+      "175/25s",
+      "275/25s",
+      "50/25s"
+    ],
+    [
+      "225/25s",
+      "225/25s",
+      "1275/25s"
+    ]
+  ],
+  "mean_abs_rgb_errors": {
+    "174": 0.294,
+    "175": 0.383,
+    "200": 0.356,
+    "224": 0.32,
+    "225": 0.373
+  },
+  "scan": [
+    "Possible freeze at 56s",
+    "Possible freeze at 57.24s",
+    "Possible freeze at 58.44s"
+  ]
+}

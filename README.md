@@ -2,6 +2,22 @@
 
 A local editing desk for repairing short stretches of generated footage. Compare the four frames around a replacement, preview it in context, then approve or undo it. Export a 25 fps MP4 and a Final Cut Pro XML timeline. The originals stay intact.
 
+## See a real two-second edit
+
+[![Perfume shot on the original timeline and a ring shot in the replacement interval](examples/comparison.jpg)](examples/comparison.mp4)
+
+[Watch the muted comparison](https://raw.githubusercontent.com/maneesh0rai-cpu/am-open-cinema/main/examples/comparison.mp4) · [Test results](examples/results.json) · [A&M Studios portfolio](https://www.amstudiosfilms.com/)
+
+We tested the editor on a copy of the finished 60-second showreel. At 7–9 seconds, the edit uses the ring shot from 11–13 seconds. The green border marks the replacement in this six-second excerpt. Both shots came from the source reel. The comparison layout was added separately with FFmpeg.
+
+The original runs at 24 fps. The 720p export contains 1,500 decoded frames at 25 fps and 60 seconds of stereo audio. The test checks five frames against the normalized source and all three FCPXML segments. Three possible freezes fall on the closing title card. Audio follows the replacement, so listen for music cuts before using this technique on a finished mix.
+
+To repeat the check, download the [original reel](https://www.amstudiosfilms.com/assets/am-studios-showreel-60s.mp4) and run the following command from the project directory. The script checks the exact source digest, uses temporary files and requires no API keys.
+
+```sh
+python3 verify_showreel.py /path/to/am-studios-showreel-60s.mp4
+```
+
 ## Start on macOS or Linux
 
 Install Python 3.9+ and FFmpeg 6+ with ffprobe and libx264. On a Mac with Homebrew, run `brew install python ffmpeg`. Extract or clone this directory, open a terminal inside it and run
@@ -42,4 +58,4 @@ The sample produces test patterns. No live model provider, semantic face matchin
 
 Run `python3 -m unittest -v` from this folder. The tests use temporary synthetic media and include a full demo render. For issues, include OS, Python and FFmpeg versions and reproducible steps with synthetic footage. Keep client data, keys and exports out of commits.
 
-MIT license. See [LICENSE](LICENSE).
+Software is licensed under [MIT](LICENSE). The [portfolio media](examples/NOTICE.md) is excluded.
